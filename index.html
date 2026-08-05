@@ -1,0 +1,1650 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="hibi.">
+<meta name="theme-color" content="#ffffff">
+<!-- アイコンは単一HTMLを保つため埋め込み。元データは SVG/アセット 1.svg -->
+<link rel="icon" type="image/png" sizes="64x64" href="data:image/png;base64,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">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<title>hibi. — タスクと日記</title>
+<style>
+/* =========================================================
+   1. デザイントークン
+   色・文字・余白・角丸・罫線・影・寸法・時間はすべてここで定義する。
+   コンポーネント側に生の値（HEX・任意px）を書かない。
+========================================================= */
+:root{
+  /* --- color: surface --- */
+  --color-background:        #ffffff;
+  --color-surface-primary:   #ffffff;
+  --color-surface-secondary: #f5f5f3;
+  --color-surface-tertiary:  #ececea;
+
+  /* --- color: text --- */
+  --color-text-primary:   #232322;
+  --color-text-secondary: #575757;
+  --color-text-muted:     #8c8b87;
+  --color-text-disabled:  #b1b0ae;
+
+  /* --- color: border --- */
+  --color-border-primary:   #d1d0cd;
+  --color-border-secondary: #e4e4e3;
+  --color-border-strong:    #8c8b87;
+
+  /* --- color: action --- */
+  --color-action-primary:       #232322;
+  --color-action-primary-hover: #424242;
+  --color-action-primary-text:  #ffffff;
+
+  /* --- color: accent / semantic --- */
+  --color-accent:        #275d72;
+  --color-accent-subtle: #e8f1f4;
+  --color-positive:      #326b4f;
+  --color-warning:       #8a6524;
+  --color-negative:      #a64343;
+  --color-focus-ring:    #275d72;
+  --color-overlay:       rgb(35 35 34 / .32);
+
+  /* --- typography --- */
+  --font-sans: Inter, "Noto Sans JP", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "Noto Sans Mono", "SFMono-Regular", Consolas, monospace;
+
+  --font-size-xs:   11px;
+  --font-size-sm:   12px;
+  --font-size-md:   14px;
+  --font-size-base: 16px;
+  --font-size-lg:   18px;
+  --font-size-xl:   24px;
+  --font-size-2xl:  32px;
+
+  --font-weight-regular: 400;
+  --font-weight-medium:  500;
+  --font-weight-semibold:600;
+
+  --line-height-ui:      1.3;
+  --line-height-body:    1.6;
+  --line-height-heading: 1.3;
+
+  /* --- space (4px 基準) --- */
+  --space-1:  4px;
+  --space-2:  8px;
+  --space-3:  12px;
+  --space-4:  16px;
+  --space-5:  20px;
+  --space-6:  24px;
+  --space-8:  32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+
+  /* --- radius --- */
+  --radius-xs:   2px;
+  --radius-sm:   4px;
+  --radius-md:   6px;
+  --radius-lg:   8px;
+  --radius-full: 9999px;
+
+  /* --- border width --- */
+  --border-width-default: 1px;
+  --border-width-strong:  2px;
+  --focus-ring-offset:    2px;
+
+  /* --- elevation（浮遊要素のみ） --- */
+  --shadow-floating: 0 4px 12px rgb(0 0 0 / .08), 0 1px 3px rgb(0 0 0 / .06);
+  --shadow-modal:    0 16px 48px rgb(0 0 0 / .16);
+
+  /* --- motion --- */
+  --duration-fast:    100ms;
+  --duration-default: 160ms;
+  --duration-slow:    240ms;
+  --duration-pulse:   1200ms;   /* 処理中を示す明滅の周期 */
+  --easing: cubic-bezier(.2,0,.2,1);
+
+  /* --- size --- */
+  --control-height-sm: 28px;
+  --control-height-md: 36px;
+  --control-height-lg: 44px;
+
+  --row-height-compact:     32px;
+  --row-height-default:     40px;
+  --row-height-comfortable: 48px;
+
+  --sidebar-width:  208px;
+  --content-width:  920px;
+  --tabbar-height:  56px;
+
+  /* 可読幅（用途ごとの最大幅） */
+  --measure-text:     560px;   /* 読ませる文章 */
+  --measure-form:     400px;   /* 入力フォーム */
+  --measure-calendar: 420px;   /* 月グリッド */
+  --measure-dialog:   360px;
+  --measure-toast:    320px;
+}
+
+/* =========================================================
+   2. base
+========================================================= */
+*,*::before,*::after{ box-sizing:border-box; }
+html,body{ margin:0; padding:0; }
+html{ -webkit-text-size-adjust:100%; }
+body{
+  background:var(--color-background);
+  color:var(--color-text-primary);
+  font-family:var(--font-sans);
+  font-size:var(--font-size-md);
+  font-weight:var(--font-weight-regular);
+  line-height:var(--line-height-body);
+  -webkit-font-smoothing:antialiased;
+}
+h1,h2,h3,p,figure,ul,ol{ margin:0; padding:0; }
+ul,ol{ list-style:none; }
+button,input,textarea,select{ font-family:inherit; font-size:inherit; color:inherit; }
+:focus{ outline:none; }
+:focus-visible{
+  outline:var(--border-width-strong) solid var(--color-focus-ring);
+  outline-offset:var(--focus-ring-offset);
+  border-radius:var(--radius-xs);
+}
+.icon{ flex:none; display:block; }
+.u-mono{ font-family:var(--font-mono); font-variant-numeric:tabular-nums; }
+.u-visually-hidden{
+  position:absolute; width:1px; height:1px; overflow:hidden;
+  clip:rect(0 0 0 0); clip-path:inset(50%); white-space:nowrap;
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{ animation-duration:.01ms !important; transition-duration:.01ms !important; }
+}
+
+/* =========================================================
+   3. コンポーネント
+========================================================= */
+
+/* --- Button ---------------------------------------------
+   variant: primary / secondary / ghost / danger
+   size:    sm / md(既定) / lg
+   state:   hover / active / focus-visible / disabled / loading
+--------------------------------------------------------- */
+.btn{
+  display:inline-flex; align-items:center; justify-content:center; gap:var(--space-2);
+  height:var(--control-height-md); padding:0 var(--space-4);
+  border:var(--border-width-default) solid transparent;
+  border-radius:var(--radius-sm);
+  background:transparent;
+  font-size:var(--font-size-md); font-weight:var(--font-weight-medium);
+  line-height:var(--line-height-ui);
+  cursor:pointer; white-space:nowrap;
+  transition:background-color var(--duration-fast) var(--easing),
+             border-color var(--duration-fast) var(--easing),
+             color var(--duration-fast) var(--easing);
+}
+.btn--sm{ height:var(--control-height-sm); padding:0 var(--space-3); font-size:var(--font-size-sm); }
+.btn--lg{ height:var(--control-height-lg); padding:0 var(--space-5); }
+
+.btn--primary{ background:var(--color-action-primary); color:var(--color-action-primary-text); }
+.btn--primary:hover:not(:disabled){ background:var(--color-action-primary-hover); }
+.btn--primary:active:not(:disabled){ background:var(--color-action-primary); }
+
+.btn--secondary{ border-color:var(--color-border-primary); color:var(--color-text-primary); background:var(--color-surface-primary); }
+.btn--secondary:hover:not(:disabled){ background:var(--color-surface-secondary); }
+.btn--secondary:active:not(:disabled){ background:var(--color-surface-tertiary); }
+
+.btn--ghost{ color:var(--color-text-secondary); }
+.btn--ghost:hover:not(:disabled){ background:var(--color-surface-secondary); color:var(--color-text-primary); }
+.btn--ghost:active:not(:disabled){ background:var(--color-surface-tertiary); }
+
+.btn--danger{ border-color:var(--color-border-primary); color:var(--color-negative); background:var(--color-surface-primary); }
+.btn--danger:hover:not(:disabled){ background:var(--color-negative); border-color:var(--color-negative); color:var(--color-action-primary-text); }
+
+.btn:disabled{ color:var(--color-text-disabled); cursor:not-allowed; }
+.btn--primary:disabled{ background:var(--color-surface-tertiary); color:var(--color-text-disabled); }
+.btn--secondary:disabled{ border-color:var(--color-border-secondary); background:var(--color-surface-primary); }
+.btn.is-loading{ pointer-events:none; }
+.btn.is-loading .btn__label{ animation:pulse var(--duration-pulse) ease-in-out infinite; }
+@keyframes pulse{ 0%,100%{opacity:1} 50%{opacity:.5} }
+
+/* --- IconButton ----------------------------------------- */
+.icon-btn{
+  display:inline-flex; align-items:center; justify-content:center;
+  width:var(--control-height-md); height:var(--control-height-md);
+  padding:0; border:var(--border-width-default) solid transparent;
+  border-radius:var(--radius-sm); background:transparent;
+  color:var(--color-text-secondary); cursor:pointer;
+  transition:background-color var(--duration-fast) var(--easing), color var(--duration-fast) var(--easing);
+}
+.icon-btn:hover:not(:disabled){ background:var(--color-surface-secondary); color:var(--color-text-primary); }
+.icon-btn:active:not(:disabled){ background:var(--color-surface-tertiary); }
+.icon-btn:disabled{ color:var(--color-text-disabled); cursor:not-allowed; }
+.icon-btn--sm{ width:var(--control-height-sm); height:var(--control-height-sm); }
+
+/* --- Field / Input / Textarea ---------------------------- */
+.field{ display:flex; flex-direction:column; gap:var(--space-2); }
+.field + .field{ margin-top:var(--space-4); }
+.field__label{
+  font-size:var(--font-size-sm); font-weight:var(--font-weight-medium);
+  line-height:var(--line-height-ui); color:var(--color-text-secondary);
+}
+.field__hint{ font-size:var(--font-size-sm); line-height:var(--line-height-body); color:var(--color-text-muted); }
+.field__error{ font-size:var(--font-size-sm); line-height:var(--line-height-body); color:var(--color-negative); }
+
+.input,.textarea{
+  width:100%; padding:0 var(--space-3);
+  border:var(--border-width-default) solid var(--color-border-primary);
+  border-radius:var(--radius-sm);
+  background:var(--color-surface-primary);
+  color:var(--color-text-primary);
+  font-size:var(--font-size-base);
+  line-height:var(--line-height-ui);
+  transition:border-color var(--duration-fast) var(--easing);
+}
+.input{ height:var(--control-height-md); }
+.textarea{
+  padding:var(--space-3); min-height:calc(var(--control-height-md) * 2);
+  line-height:var(--line-height-body); resize:none; display:block;
+}
+.input::placeholder,.textarea::placeholder{ color:var(--color-text-muted); }
+.input:hover:not(:disabled),.textarea:hover:not(:disabled){ border-color:var(--color-border-strong); }
+.input:focus-visible,.textarea:focus-visible{ border-color:var(--color-focus-ring); outline-offset:-1px; }
+.input:disabled,.textarea:disabled{ background:var(--color-surface-secondary); color:var(--color-text-disabled); }
+.field--error .input,.field--error .textarea{ border-color:var(--color-negative); }
+.input--date{ font-family:var(--font-mono); width:auto; }
+/* 今日の書き込み欄。入力欄というより「紙」として、枠を持たず余白だけで受ける */
+.textarea--note{
+  border:none; border-radius:0; padding:0;
+  min-height:calc(var(--control-height-lg) * 3);
+}
+.textarea--note:hover:not(:disabled){ border-color:transparent; }
+.textarea--note:focus-visible{ outline-offset:var(--space-2); }
+
+/* --- Checkbox ------------------------------------------- */
+.checkbox{
+  flex:none; position:relative; width:var(--space-4); height:var(--space-4);
+  margin:0; appearance:none; cursor:pointer;
+  border:var(--border-width-default) solid var(--color-border-strong);
+  border-radius:var(--radius-xs); background:var(--color-surface-primary);
+  transition:background-color var(--duration-fast) var(--easing),
+             border-color var(--duration-fast) var(--easing);
+}
+.checkbox:hover:not(:disabled){ border-color:var(--color-text-primary); }
+.checkbox:checked{ background:var(--color-action-primary); border-color:var(--color-action-primary); }
+.checkbox:checked::after{
+  content:''; position:absolute; inset:0;
+  background:var(--color-action-primary-text);
+  clip-path:polygon(13% 48%,3% 58%,38% 92%,97% 22%,86% 13%,37% 71%);
+}
+.checkbox:disabled{ border-color:var(--color-border-secondary); cursor:not-allowed; }
+
+/* --- SegmentedControl（種別の切替） ---------------------- */
+.segmented{
+  display:inline-flex; flex:none; height:var(--control-height-md);
+  border:var(--border-width-default) solid var(--color-border-primary);
+  border-radius:var(--radius-sm); overflow:hidden;
+}
+.segmented__item{
+  display:inline-flex; align-items:center; padding:0 var(--space-3);
+  border:none; background:var(--color-surface-primary);
+  color:var(--color-text-muted);
+  font-size:var(--font-size-sm); font-weight:var(--font-weight-medium);
+  line-height:var(--line-height-ui); cursor:pointer;
+  transition:background-color var(--duration-fast) var(--easing), color var(--duration-fast) var(--easing);
+}
+.segmented__item + .segmented__item{ border-left:var(--border-width-default) solid var(--color-border-secondary); }
+.segmented__item:hover{ background:var(--color-surface-secondary); color:var(--color-text-primary); }
+.segmented__item[aria-checked="true"]{ background:var(--color-surface-tertiary); color:var(--color-text-primary); }
+.segmented__item:focus-visible{ outline-offset:calc(var(--focus-ring-offset) * -1); }
+
+/* --- Tag（属性ラベル） ----------------------------------- */
+.tag{
+  display:inline-flex; align-items:center; gap:var(--space-1);
+  height:var(--space-5); padding:0 var(--space-2);
+  border:var(--border-width-default) solid var(--color-border-secondary);
+  border-radius:var(--radius-sm);
+  color:var(--color-text-secondary);
+  font-size:var(--font-size-xs); font-weight:var(--font-weight-medium);
+  line-height:var(--line-height-ui); white-space:nowrap;
+}
+.tag--accent{ border-color:var(--color-accent); color:var(--color-accent); background:var(--color-accent-subtle); }
+.tag--negative{ border-color:var(--color-negative); color:var(--color-negative); }
+
+/* --- Section -------------------------------------------- */
+.section{ margin-top:var(--space-8); }
+.section:first-child{ margin-top:0; }
+.section__head{
+  display:flex; align-items:baseline; gap:var(--space-2);
+  padding-bottom:var(--space-2);
+}
+.section__title{
+  font-size:var(--font-size-sm); font-weight:var(--font-weight-medium);
+  line-height:var(--line-height-ui); color:var(--color-text-secondary);
+}
+/* 日付など、そのセクションの主語が見出し自体になる場合 */
+.section__title--strong{
+  font-size:var(--font-size-base); font-weight:var(--font-weight-semibold);
+  line-height:var(--line-height-heading); color:var(--color-text-primary);
+}
+.section__count{ font-size:var(--font-size-sm); color:var(--color-text-muted); }
+.section__aside{ display:flex; align-items:center; gap:var(--space-1); margin-left:auto; }
+
+/* --- List / Row（タスク行） ------------------------------ */
+.list{ border-top:var(--border-width-default) solid var(--color-border-secondary); }
+.list__item{ border-bottom:var(--border-width-default) solid var(--color-border-secondary); }
+.row{
+  display:flex; align-items:flex-start; gap:var(--space-3);
+  min-height:var(--row-height-default); padding:var(--space-2) var(--space-2);
+  margin:0 calc(var(--space-2) * -1);
+  transition:background-color var(--duration-fast) var(--easing);
+}
+.list__item:hover .row{ background:var(--color-surface-secondary); }
+.list__item.is-open .row{ background:var(--color-surface-secondary); }
+.row__check{ margin-top:var(--space-2); }
+.row__title{
+  flex:1; min-width:0; padding:var(--space-1) 0;
+  border:none; background:none; text-align:left; cursor:pointer;
+  font-size:var(--font-size-md); line-height:var(--line-height-ui);
+  color:var(--color-text-primary); word-break:break-word;
+}
+.row__meta{
+  flex:none; display:flex; align-items:center; gap:var(--space-2);
+  padding-top:var(--space-1); min-height:var(--space-6);
+}
+.row__date{ font-family:var(--font-mono); font-size:var(--font-size-sm); color:var(--color-text-muted); }
+.row__date--overdue{ color:var(--color-negative); }
+.is-done .row__title{ color:var(--color-text-muted); text-decoration:line-through; text-decoration-thickness:1px; }
+.is-done .row__date{ color:var(--color-text-disabled); }
+
+/* --- 行内編集パネル -------------------------------------- */
+.editor{
+  display:flex; flex-direction:column; gap:var(--space-4);
+  padding:var(--space-2) 0 var(--space-4) calc(var(--space-4) + var(--space-3));
+}
+.editor__row{ display:flex; align-items:center; gap:var(--space-2); flex-wrap:wrap; }
+.editor__label{
+  font-size:var(--font-size-sm); font-weight:var(--font-weight-medium);
+  color:var(--color-text-secondary); margin-right:var(--space-1);
+}
+.editor__spacer{ margin-left:auto; }
+
+/* --- 箱の行（タスク行と同じ骨格。頭がチェックではなく★） --- */
+.seed-star{
+  flex:none; display:flex; align-items:center; justify-content:center;
+  width:var(--space-6); height:var(--space-6); margin-top:var(--space-1);
+  padding:0; border:none; border-radius:var(--radius-sm); background:none;
+  color:var(--color-text-disabled); cursor:pointer;
+  transition:color var(--duration-fast) var(--easing), background-color var(--duration-fast) var(--easing);
+}
+.seed-star:hover{ background:var(--color-surface-secondary); color:var(--color-text-secondary); }
+.seed-star[aria-pressed="true"]{ color:var(--color-accent); }
+.seed-star[aria-pressed="true"] .icon{ fill:currentColor; }
+.seed-text{
+  flex:1; min-width:0; padding:var(--space-1) 0;
+  color:var(--color-text-primary);
+  font-size:var(--font-size-md); line-height:var(--line-height-body);
+  white-space:pre-wrap; word-break:break-word;   /* 途中で切らず全文を出す */
+}
+.seed-actions{ flex:none; display:flex; align-items:center; gap:var(--space-1); }
+.seed-actions .icon-btn{ opacity:0; transition:opacity var(--duration-fast) var(--easing); }
+.list__item:hover .seed-actions .icon-btn,
+.seed-actions .icon-btn:focus-visible{ opacity:1; }
+.seed-actions .icon-btn.is-done{ opacity:1; color:var(--color-positive); }
+
+/* --- 絞り込みバー（入力の邪魔をしないようリストの上に置く） --- */
+.filter{
+  display:flex; align-items:center; gap:var(--space-2);
+  margin-top:var(--space-4);
+}
+.filter__box{
+  flex:1; min-width:0; display:flex; align-items:center; gap:var(--space-2);
+  height:var(--control-height-md); padding:0 var(--space-3);
+  border:var(--border-width-default) solid var(--color-border-primary);
+  border-radius:var(--radius-sm); color:var(--color-text-muted);
+}
+.filter__box:focus-within{ border-color:var(--color-focus-ring); }
+.filter__input{
+  flex:1; min-width:0; border:none; outline:none; background:none; padding:0;
+  color:var(--color-text-primary); font-size:var(--font-size-base);
+}
+
+/* --- EmptyState ----------------------------------------- */
+.empty{
+  padding:var(--space-4) 0;
+  border-bottom:var(--border-width-default) solid var(--color-border-secondary);
+  color:var(--color-text-muted); font-size:var(--font-size-md);
+  line-height:var(--line-height-body);
+}
+.list + .empty,.empty:first-child{ border-top:var(--border-width-default) solid var(--color-border-secondary); }
+
+/* --- Disclosure（折りたたみ） ---------------------------- */
+.disclosure__trigger{
+  display:flex; align-items:center; gap:var(--space-2);
+  height:var(--control-height-md); padding:0 var(--space-2); margin-left:calc(var(--space-2) * -1);
+  border:none; border-radius:var(--radius-sm); background:none; cursor:pointer;
+  color:var(--color-text-secondary);
+  font-size:var(--font-size-sm); font-weight:var(--font-weight-medium);
+}
+.disclosure__trigger:hover{ background:var(--color-surface-secondary); color:var(--color-text-primary); }
+.disclosure__trigger .icon{ transition:transform var(--duration-fast) var(--easing); }
+.disclosure__trigger[aria-expanded="true"] .icon{ transform:rotate(90deg); }
+
+/* --- Tooltip -------------------------------------------- */
+.tip{ position:relative; }
+.tip__bubble{
+  position:absolute; top:calc(100% + var(--space-2)); left:50%; transform:translateX(-50%);
+  padding:var(--space-1) var(--space-2);
+  border-radius:var(--radius-sm); background:var(--color-text-primary);
+  color:var(--color-action-primary-text);
+  font-size:var(--font-size-xs); line-height:var(--line-height-ui); white-space:nowrap;
+  box-shadow:var(--shadow-floating);
+  opacity:0; pointer-events:none; z-index:20;
+  transition:opacity var(--duration-fast) var(--easing);
+}
+.tip:hover .tip__bubble,.tip:focus-within .tip__bubble{ opacity:1; }
+
+/* --- Dialog --------------------------------------------- */
+.dialog-backdrop{
+  position:fixed; inset:0; z-index:60;
+  display:flex; align-items:center; justify-content:center; padding:var(--space-4);
+  background:var(--color-overlay);
+}
+.dialog-backdrop[hidden]{ display:none; }
+.dialog{
+  width:100%; max-width:var(--measure-dialog); padding:var(--space-6);
+  border-radius:var(--radius-lg); background:var(--color-surface-primary);
+  box-shadow:var(--shadow-modal);
+}
+.dialog__title{
+  font-size:var(--font-size-base); font-weight:var(--font-weight-semibold);
+  line-height:var(--line-height-heading);
+}
+.dialog__body{
+  margin-top:var(--space-2); color:var(--color-text-secondary);
+  font-size:var(--font-size-md); line-height:var(--line-height-body);
+}
+.dialog__actions{ display:flex; justify-content:flex-end; gap:var(--space-2); margin-top:var(--space-6); }
+
+/* --- Toast ---------------------------------------------- */
+.toast-region{
+  position:fixed; left:var(--space-4); bottom:var(--space-4); z-index:50;
+  display:flex; flex-direction:column; gap:var(--space-2);
+}
+.toast{
+  display:flex; align-items:flex-start; gap:var(--space-2);
+  max-width:var(--measure-toast); padding:var(--space-3) var(--space-4);
+  border-radius:var(--radius-md); background:var(--color-text-primary);
+  color:var(--color-action-primary-text);
+  font-size:var(--font-size-sm); line-height:var(--line-height-body);
+  box-shadow:var(--shadow-floating);
+}
+.toast__close{ margin-left:var(--space-2); color:inherit; opacity:.7; }
+.toast__close:hover{ opacity:1; background:transparent; }
+
+/* =========================================================
+   4. レイアウト
+   左サイドバー + 上部ツールバー + メイン。左揃え。
+========================================================= */
+.app{ display:flex; min-height:100vh; }
+
+.sidebar{
+  position:sticky; top:0; align-self:flex-start;
+  display:flex; flex-direction:column;
+  width:var(--sidebar-width); height:100vh; flex:none;
+  padding:var(--space-6) var(--space-3);
+  border-right:var(--border-width-default) solid var(--color-border-secondary);
+}
+.sidebar__brand{
+  padding:0 var(--space-2) var(--space-6);
+  font-size:var(--font-size-lg); font-weight:var(--font-weight-semibold);
+  line-height:var(--line-height-heading);
+}
+.sidebar__brand span{ color:var(--color-accent); }
+.nav{ display:flex; flex-direction:column; gap:var(--space-1); }
+.nav__item{
+  display:flex; align-items:center; gap:var(--space-3);
+  height:var(--control-height-md); padding:0 var(--space-2);
+  border:none; border-radius:var(--radius-sm); background:none;
+  color:var(--color-text-secondary);
+  font-size:var(--font-size-md); font-weight:var(--font-weight-medium);
+  line-height:var(--line-height-ui); text-align:left; cursor:pointer;
+  transition:background-color var(--duration-fast) var(--easing), color var(--duration-fast) var(--easing);
+}
+.nav__item:hover{ background:var(--color-surface-secondary); color:var(--color-text-primary); }
+.nav__item[aria-current="page"]{ background:var(--color-surface-tertiary); color:var(--color-text-primary); }
+.nav__badge{
+  margin-left:auto; font-family:var(--font-mono);
+  font-size:var(--font-size-xs); color:var(--color-negative);
+}
+
+.main{ flex:1; min-width:0; display:flex; flex-direction:column; }
+.toolbar{
+  display:flex; align-items:center; gap:var(--space-4);
+  min-height:var(--space-16); padding:var(--space-4) var(--space-8);
+  border-bottom:var(--border-width-default) solid var(--color-border-secondary);
+}
+.toolbar__title{
+  font-size:var(--font-size-lg); font-weight:var(--font-weight-semibold);
+  line-height:var(--line-height-heading);
+}
+.toolbar__sub{
+  font-family:var(--font-mono); font-size:var(--font-size-sm);
+  color:var(--color-text-muted);
+}
+.toolbar__actions{ display:flex; align-items:center; gap:var(--space-2); margin-left:auto; }
+
+.content{
+  flex:1; width:100%; max-width:var(--content-width);
+  padding:var(--space-8) var(--space-8) var(--space-16);
+}
+
+/* --- 同期ステータス（ツールバー） ------------------------ */
+.sync{ gap:var(--space-2); }
+.sync__dot{
+  width:var(--space-2); height:var(--space-2); flex:none;
+  border-radius:var(--radius-full); background:var(--color-border-strong);
+}
+.sync--ok .sync__dot{ background:var(--color-positive); }
+.sync--busy .sync__dot{ background:var(--color-accent); animation:pulse var(--duration-pulse) ease-in-out infinite; }
+.sync--dirty .sync__dot{ background:var(--color-warning); }
+.sync--error .sync__dot{ background:var(--color-negative); }
+.sync--error{ color:var(--color-negative); }
+
+/* --- タスク追加フォーム ---------------------------------- */
+/* --- QuickAdd（リストの1行目として振る舞う入力行） --------
+   独立したフォームの箱にせず、タスク行と同じ寸法・同じ罫線でリストに連続させる。
+   確定ボタンは文字が入っているときだけ現れる。
+--------------------------------------------------------- */
+.quick-add{
+  display:flex; align-items:center; gap:var(--space-3);
+  min-height:var(--row-height-default);
+  padding:var(--space-1) 0;
+  border-bottom:var(--border-width-default) solid var(--color-border-secondary);
+  transition:border-color var(--duration-fast) var(--easing);
+}
+.quick-add__mark{
+  flex:none; display:flex; color:var(--color-text-muted);
+  transition:color var(--duration-fast) var(--easing);
+}
+.quick-add__input{
+  flex:1; min-width:0; height:var(--control-height-md);
+  border:none; outline:none; background:none; padding:0;
+  color:var(--color-text-primary);
+  font-size:var(--font-size-base);   /* iOSの自動ズーム回避のため16px */
+  line-height:var(--line-height-ui);
+}
+.quick-add__input::placeholder{ color:var(--color-text-muted); }
+.quick-add:focus-within{ border-bottom-color:var(--color-text-primary); }
+.quick-add:focus-within .quick-add__mark{ color:var(--color-text-primary); }
+.quick-add__submit[hidden]{ display:none; }
+
+/* 入力行の下にリストが続くとき、罫線を二重にしない */
+.quick-add + .list,
+.quick-add + .empty{ border-top:none; }
+
+/* --- カレンダー ------------------------------------------ */
+.calendar{ max-width:var(--measure-calendar); }
+.calendar__grid{ display:grid; grid-template-columns:repeat(7,1fr); }
+.calendar__wd{
+  padding:var(--space-1) 0 var(--space-2);
+  border-bottom:var(--border-width-default) solid var(--color-border-secondary);
+  color:var(--color-text-muted);
+  font-size:var(--font-size-xs); font-weight:var(--font-weight-medium);
+  line-height:var(--line-height-ui); text-align:center;
+}
+.calendar__day{
+  position:relative; display:flex; flex-direction:column;
+  align-items:center; justify-content:center; gap:var(--space-1);
+  height:var(--control-height-lg); padding:0;
+  border:var(--border-width-default) solid transparent; border-radius:var(--radius-sm);
+  background:none; cursor:pointer;
+  font-family:var(--font-mono); font-size:var(--font-size-md);
+  color:var(--color-text-primary);
+  transition:background-color var(--duration-fast) var(--easing), color var(--duration-fast) var(--easing);
+}
+.calendar__day:hover{ background:var(--color-surface-secondary); }
+.calendar__day--out{ color:var(--color-text-disabled); }
+.calendar__day--today{ font-weight:var(--font-weight-semibold); color:var(--color-accent); }
+.calendar__day[aria-pressed="true"]{ background:var(--color-action-primary); color:var(--color-action-primary-text); }
+.calendar__dot{
+  position:absolute; bottom:var(--space-1);
+  width:var(--space-1); height:var(--space-1);
+  border-radius:var(--radius-full); background:var(--color-accent);
+}
+.calendar__day[aria-pressed="true"] .calendar__dot{ background:var(--color-action-primary-text); }
+.calendar__day--today .calendar__dot{ background:var(--color-accent); }
+
+/* --- 設定 ------------------------------------------------ */
+.prose{ max-width:var(--measure-text); color:var(--color-text-primary); font-size:var(--font-size-md); line-height:var(--line-height-body); }
+.prose a{ color:var(--color-accent); }
+ol.prose,.prose ol{ padding-left:var(--space-5); list-style:decimal; }
+ul.prose,.prose ul{ padding-left:var(--space-5); list-style:disc; }
+ol.prose::marker,ul.prose::marker{ color:var(--color-text-muted); }
+.prose li + li{ margin-top:var(--space-2); }
+.prose li::marker{ color:var(--color-text-muted); }
+.prose + .prose{ margin-top:var(--space-3); }
+.form{ max-width:var(--measure-form); margin-top:var(--space-5); }
+.status-card{
+  max-width:var(--measure-text); padding:var(--space-4);
+  border-left:var(--border-width-strong) solid var(--color-border-primary);
+  background:var(--color-surface-secondary);
+  font-size:var(--font-size-md); line-height:var(--line-height-body);
+}
+.status-card dl{ display:grid; grid-template-columns:auto 1fr; gap:var(--space-1) var(--space-4); margin:0; }
+.status-card dt{ color:var(--color-text-secondary); font-size:var(--font-size-sm); }
+.status-card dd{ margin:0; font-family:var(--font-mono); font-size:var(--font-size-sm); word-break:break-all; }
+.actions{ display:flex; gap:var(--space-2); flex-wrap:wrap; margin-top:var(--space-4); }
+
+/* --- モバイル用タブバー（既定は非表示） ------------------- */
+.tabbar{ display:none; }
+
+/* =========================================================
+   5. レスポンシブ
+   縮小ではなく構造を変える。サイドバー → 下部タブバー。
+   ブレークポイント: 900px（サイドバー→タブバー）
+   ※ CSS変数はメディアクエリ条件に使えないため、ここだけ数値を直書きする。
+========================================================= */
+@media (max-width:899px){
+  .sidebar{ display:none; }
+  .toolbar{
+    position:sticky; top:0; z-index:30;
+    min-height:var(--control-height-lg); padding:var(--space-3) var(--space-4);
+    background:var(--color-background);
+  }
+  .content{
+    padding:var(--space-5) var(--space-4);
+    padding-bottom:calc(var(--tabbar-height) + var(--space-10) + env(safe-area-inset-bottom));
+  }
+  .tabbar{
+    position:fixed; left:0; right:0; bottom:0; z-index:40;
+    display:grid; grid-template-columns:repeat(5,1fr);
+    padding-bottom:env(safe-area-inset-bottom);
+    border-top:var(--border-width-default) solid var(--color-border-secondary);
+    background:var(--color-background);
+  }
+  .tabbar__item{
+    display:flex; flex-direction:column; align-items:center; justify-content:center; gap:var(--space-1);
+    height:var(--tabbar-height); padding:0; border:none; background:none; cursor:pointer;
+    color:var(--color-text-muted);
+    font-size:var(--font-size-xs); font-weight:var(--font-weight-medium);
+    line-height:var(--line-height-ui); white-space:nowrap;
+  }
+  .tabbar__item[aria-current="page"]{ color:var(--color-text-primary); }
+  .row{ min-height:var(--row-height-comfortable); }
+  .toast-region{ left:var(--space-4); right:var(--space-4); bottom:calc(var(--tabbar-height) + var(--space-4) + env(safe-area-inset-bottom)); }
+  .toast{ max-width:none; }
+}
+</style>
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+    <div class="sidebar__brand">hibi<span>.</span></div>
+    <nav class="nav" id="nav" aria-label="メインナビゲーション"></nav>
+  </aside>
+
+  <div class="main">
+    <header class="toolbar">
+      <h1 class="toolbar__title" id="toolbar-title"></h1>
+      <span class="toolbar__sub" id="toolbar-sub"></span>
+      <div class="toolbar__actions" id="toolbar-actions"></div>
+    </header>
+    <div class="content" id="content"></div>
+  </div>
+</div>
+
+<nav class="tabbar" id="tabbar" aria-label="メインナビゲーション"></nav>
+
+<div class="dialog-backdrop" id="dialog-backdrop" hidden>
+  <div class="dialog" role="dialog" aria-modal="true" aria-labelledby="dialog-title">
+    <h2 class="dialog__title" id="dialog-title"></h2>
+    <p class="dialog__body" id="dialog-body"></p>
+    <div class="dialog__actions" id="dialog-actions"></div>
+  </div>
+</div>
+
+<div class="toast-region" id="toast-region" aria-live="polite"></div>
+
+<script>
+'use strict';
+/* =========================================================
+   hibi. — タスクと日記
+   単一HTML / データは localStorage + GitHub Gist（任意）
+========================================================= */
+
+/* ---------------------------------------------------------
+   アイコン（Lucide 1セットに統一・16px・stroke 1.5）
+--------------------------------------------------------- */
+const ICON_PATHS = {
+  'calendar-check':'<rect width="18" height="18" x="3" y="4" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/><path d="m9 16 2 2 4-4"/>',
+  'calendar-days' :'<rect width="18" height="18" x="3" y="4" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/><path d="M8 14h.01M12 14h.01M16 14h.01M8 18h.01M12 18h.01"/>',
+  'list'          :'<path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/>',
+  'sliders'       :'<path d="M21 4h-7M10 4H3M21 12h-9M8 12H3M21 20h-5M12 20H3M14 2v4M8 10v4M16 18v4"/>',
+  'plus'          :'<path d="M5 12h14M12 5v14"/>',
+  'trash'         :'<path d="M3 6h18M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/><path d="M10 11v6M14 11v6"/>',
+  'chevron-left'  :'<path d="m15 18-6-6 6-6"/>',
+  'chevron-right' :'<path d="m9 18 6-6-6-6"/>',
+  'x'             :'<path d="M18 6 6 18M6 6l12 12"/>',
+  'download'      :'<path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="M7 10l5 5 5-5M12 15V3"/>',
+  'refresh'       :'<path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"/><path d="M8 16H3v5"/>',
+  'inbox'         :'<path d="M22 12h-6l-2 3h-4l-2-3H2"/><path d="M5.45 5.11 2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11z"/>',
+  'star'          :'<path d="M11.5 3.2a.55.55 0 0 1 1 0l2.2 4.5c.1.2.3.3.5.4l4.9.7a.55.55 0 0 1 .3.94l-3.6 3.5c-.15.15-.2.35-.2.55l.85 4.9a.55.55 0 0 1-.8.58l-4.4-2.3a.6.6 0 0 0-.55 0l-4.4 2.3a.55.55 0 0 1-.8-.58l.85-4.9c0-.2-.05-.4-.2-.55l-3.6-3.5a.55.55 0 0 1 .3-.94l4.9-.7c.2-.1.4-.2.5-.4z"/>',
+  'search'        :'<circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/>',
+  'copy'          :'<rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/>'
+};
+function icon(name, size){
+  size = size || 16;
+  return '<svg class="icon" width="'+size+'" height="'+size+'" viewBox="0 0 24 24" fill="none" '+
+         'stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" '+
+         'aria-hidden="true">'+ICON_PATHS[name]+'</svg>';
+}
+
+/* ---------------------------------------------------------
+   定数・状態
+--------------------------------------------------------- */
+const FILENAME = 'hibi-data.json';   // Gist内のデータファイル名（自分のGistを探す目印）
+const LS_DATA = 'hibi_data', LS_TOKEN = 'hibi_token', LS_GIST = 'hibi_gist';
+const FORGOT_DAYS = 7;               // 日付なしタスクを「忘れている」とみなす放置日数
+
+const VIEWS = [
+  { id:'today', label:'今日',    icon:'calendar-check', title:'今日' },
+  { id:'box',   label:'箱',      icon:'inbox',          title:'箱' },
+  { id:'cal',   label:'カレンダー', icon:'calendar-days',  title:'カレンダー' },
+  { id:'list',  label:'一覧',    icon:'list',           title:'タスク一覧' },
+  { id:'set',   label:'設定',    icon:'sliders',        title:'設定' }
+];
+
+let db = load();
+let view = 'today';
+let editingId = null;                 // 行内編集を開いているタスクid
+let calCursor = monthKey(todayStr()); // カレンダー表示月
+let calSel = todayStr();              // カレンダー選択日
+let showDone = false;                 // 一覧の完了済み折りたたみ
+let boxQuery = '';                    // 箱の絞り込み語
+let boxStarOnly = false;              // ★だけ表示
+let dirty = false, syncing = false, lastSyncAt = null, syncErr = null, syncTimer = null;
+let connectError = null;              // 設定画面のエラー表示
+
+function load(){
+  try{
+    const d = JSON.parse(localStorage.getItem(LS_DATA));
+    if(d && d.tasks){ if(!Array.isArray(d.seeds)) d.seeds = []; return d; }
+  }catch(e){}
+  return { version:1, tasks:[], notes:{}, seeds:[], deleted:{} };
+}
+function persist(){
+  localStorage.setItem(LS_DATA, JSON.stringify(db));
+  dirty = true;
+  schedulePush();
+  renderSync();
+}
+
+/* ---------------------------------------------------------
+   日付
+--------------------------------------------------------- */
+const WDAYS = ['日','月','火','水','木','金','土'];
+function pad(n){ return String(n).padStart(2,'0'); }
+function dstr(d){ return d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate()); }
+function todayStr(){ return dstr(new Date()); }
+function monthKey(s){ return s.slice(0,7); }
+function wday(s){ return WDAYS[new Date(s+'T00:00:00').getDay()]; }
+function fmtMD(s){ return Number(s.slice(5,7))+'/'+Number(s.slice(8,10)); }
+function fmtFull(s){ return Number(s.slice(0,4))+'年'+Number(s.slice(5,7))+'月'+Number(s.slice(8,10))+'日 '+wday(s); }
+function daysBetween(a,b){
+  return Math.round((new Date(b+'T00:00:00') - new Date(a+'T00:00:00')) / 86400000);
+}
+function daysAgoStr(n){ const d=new Date(); d.setDate(d.getDate()-n); return dstr(d); }
+function now(){ return new Date().getTime(); }
+function uid(){
+  return crypto.randomUUID ? crypto.randomUUID()
+       : String(Math.random()).slice(2)+'-'+new Date().getTime();
+}
+
+/* ---------------------------------------------------------
+   データ操作
+--------------------------------------------------------- */
+function addTask(title, kind, date){
+  title = title.trim();
+  if(!title) return;
+  db.tasks.push({ id:uid(), title, kind, cont:false, status:'open',
+                  date:date||null, createdAt:now(), updatedAt:now(), doneAt:null, doneDate:null });
+  persist();
+}
+function findTask(id){ return db.tasks.find(t=>t.id===id); }
+function toggleTask(id){
+  const t = findTask(id); if(!t) return;
+  if(t.status==='open'){ t.status='done'; t.doneAt=now(); t.doneDate=todayStr(); }
+  else { t.status='open'; t.doneAt=null; t.doneDate=null; }
+  t.updatedAt = now();
+  persist(); render();
+}
+function patchTask(id, patch){
+  const t = findTask(id); if(!t) return;
+  Object.assign(t, patch); t.updatedAt = now();
+  persist();
+}
+function deleteTask(id){
+  db.tasks = db.tasks.filter(t=>t.id!==id);
+  db.deleted[id] = now();          // 墓標（他端末へ削除を伝える）
+  editingId = null;
+  persist(); render();
+}
+/* メモと日記は「その日に書いたもの」として1つに統合した（memo）。
+   旧データの diary は初回起動時に memo へ畳み込む。 */
+function note(d){ return db.notes[d] || { memo:'', diary:'', updatedAt:0 }; }
+function setNote(d, val){
+  const n = Object.assign({ memo:'', diary:'', updatedAt:0 }, db.notes[d]);
+  if(n.memo === val) return;
+  n.memo = val; n.updatedAt = now();
+  db.notes[d] = n;                 // 空でも残す（消したことを他端末へ伝えるため）
+  persist();
+}
+/* ---------------------------------------------------------
+   箱（seeds） — 思いつきの捕獲
+   入れるときに判断させない。タグも分類も付けない（種箱 v1.0 の方針）。
+   日付は記録するが「その日のもの」ではないので、今日の画面には出さない。
+--------------------------------------------------------- */
+function addSeed(text){
+  text = text.trim();
+  if(!text) return;
+  db.seeds.unshift({ id:uid(), text, star:false, createdAt:now(), updatedAt:now() });
+  persist();
+}
+function toggleSeedStar(id){
+  const x = db.seeds.find(s=>s.id===id); if(!x) return;
+  x.star = !x.star; x.updatedAt = now();
+  persist(); render();
+}
+function deleteSeed(id){
+  db.seeds = db.seeds.filter(s=>s.id!==id);
+  db.deleted[id] = now();          // タスクと同じ墓標に置く（idは衝突しない）
+  persist(); render();
+}
+function seedList(){
+  const q = boxQuery.trim().toLowerCase();
+  return db.seeds
+    .filter(s => !boxStarOnly || s.star)
+    .filter(s => !q || s.text.toLowerCase().includes(q))
+    .sort((a,b)=> b.createdAt - a.createdAt);
+}
+
+function migrateNotes(){
+  let changed = false;
+  Object.keys(db.notes || {}).forEach(d=>{
+    const n = db.notes[d];
+    if(n && n.diary){
+      n.memo = n.memo ? (n.memo + '\n\n' + n.diary) : n.diary;
+      n.diary = ''; n.updatedAt = now();
+      changed = true;
+    }
+  });
+  if(changed) localStorage.setItem(LS_DATA, JSON.stringify(db));
+}
+
+const isOpen = t => t.status === 'open';
+/* 今日ひらいたときに並ぶもの＝「今日ぶんのやること」。
+   種別で分けない・日付なしの持ち越しは出さない（それは一覧で拾う）。 */
+function todayList(){
+  const td = todayStr();
+  return db.tasks.filter(t =>
+      (isOpen(t) && t.cont) ||                        // 継続中は毎日
+      (isOpen(t) && t.date && t.date <= td) ||        // 今日ぶん＋やり残し
+      (t.status === 'done' && t.doneDate === td)      // 今日消したものはその場に残す
+    ).sort((a,b)=> a.createdAt - b.createdAt);
+}
+function contTasks(){ return db.tasks.filter(t => isOpen(t) && t.cont); }
+function forgotTasks(){
+  const td = todayStr(), limit = daysAgoStr(FORGOT_DAYS);
+  return db.tasks.filter(t => isOpen(t) && !t.cont &&
+    ((t.date && t.date < td) || (!t.date && dstr(new Date(t.updatedAt)) < limit)))
+    .sort((a,b)=> (a.date||'9999') < (b.date||'9999') ? -1 : 1);
+}
+function doneOn(d){ return db.tasks.filter(t => t.status==='done' && t.doneDate===d); }
+/* その日を開いたときに並ぶもの（未完了＋その日に消したもの） */
+function dayList(d){
+  return db.tasks.filter(t => (isOpen(t) && t.date === d) || (t.status==='done' && t.doneDate === d))
+                 .sort((a,b)=> a.createdAt - b.createdAt);
+}
+function hasContent(d){
+  const n = db.notes[d];
+  if(n && (n.memo || n.diary)) return true;
+  return db.tasks.some(t => t.date===d || t.doneDate===d);
+}
+
+/* ---------------------------------------------------------
+   UI部品（HTML生成）
+--------------------------------------------------------- */
+function esc(s){
+  return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;')
+                  .replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+}
+function section(title, opts){
+  opts = opts || {};
+  const count = (opts.count === undefined) ? '' : '<span class="section__count u-mono">'+opts.count+'</span>';
+  const aside = opts.aside ? '<div class="section__aside">'+opts.aside+'</div>' : '';
+  const cls = 'section__title' + (opts.strong ? ' section__title--strong' : '');
+  return '<div class="section__head"><h2 class="'+cls+'">'+esc(title)+'</h2>'+count+aside+'</div>';
+}
+function emptyState(msg){ return '<p class="empty">'+esc(msg)+'</p>'; }
+
+/* タスク行 — meta は「色だけ」に頼らず必ず文字を添える */
+function taskRow(t, opt){
+  opt = opt || {};
+  const td = todayStr();
+  const meta = [];
+  // opt.hideDate: その画面では日付が自明。ただし過ぎているものは超過を必ず出す。
+  const overdue = isOpen(t) && t.date && t.date < td;
+  if(t.date && (!opt.hideDate || overdue)){
+    const late = overdue ? ' <span>'+daysBetween(t.date, td)+'日超過</span>' : '';
+    meta.push('<span class="row__date'+(overdue?' row__date--overdue':'')+'">'+fmtMD(t.date)+late+'</span>');
+  }
+  if(!t.date && opt.showIdle && isOpen(t)){
+    const d = daysBetween(dstr(new Date(t.updatedAt)), td);
+    if(d > 0) meta.push('<span class="row__date">'+d+'日前</span>');
+  }
+  if(t.kind==='personal' && !opt.hideKind) meta.push('<span class="tag">個人</span>');
+  if(t.cont && !opt.hideCont) meta.push('<span class="tag">継続</span>');
+
+  const open = editingId === t.id;
+  return '<li class="list__item'+(t.status==='done'?' is-done':'')+(open?' is-open':'')+'">'+
+    '<div class="row">'+
+      '<input type="checkbox" class="checkbox row__check" '+(t.status==='done'?'checked':'')+
+        ' onchange="toggleTask(\''+t.id+'\')" aria-label="'+esc(t.title)+' を完了にする">'+
+      '<button type="button" class="row__title" aria-expanded="'+open+'" '+
+        'onclick="openEditor(\''+t.id+'\')">'+esc(t.title)+'</button>'+
+      '<div class="row__meta">'+meta.join('')+'</div>'+
+    '</div>'+
+    (open ? taskEditor(t) : '')+
+  '</li>';
+}
+function taskList(tasks, opt, emptyMsg){
+  if(!tasks.length) return emptyState(emptyMsg || 'なし');
+  return '<ul class="list">'+tasks.map(t=>taskRow(t,opt)).join('')+'</ul>';
+}
+
+/* 行内編集パネル（属性が4つだけなのでDrawer/右パネルにせず行の中に開く） */
+function taskEditor(t){
+  return '<div class="editor">'+
+    '<div class="field">'+
+      '<label class="field__label" for="edit-title">タイトル</label>'+
+      '<input class="input" id="edit-title" type="text" value="'+esc(t.title)+'" '+
+        'onchange="renameTask(\''+t.id+'\', this.value)">'+
+    '</div>'+
+    '<div class="editor__row">'+
+      '<span class="editor__label">種別</span>'+
+      '<div class="segmented" role="radiogroup" aria-label="種別">'+
+        '<button type="button" class="segmented__item" role="radio" aria-checked="'+(t.kind==='work')+'" '+
+          'onclick="patchTask(\''+t.id+'\',{kind:\'work\'});render()">仕事</button>'+
+        '<button type="button" class="segmented__item" role="radio" aria-checked="'+(t.kind==='personal')+'" '+
+          'onclick="patchTask(\''+t.id+'\',{kind:\'personal\'});render()">個人</button>'+
+      '</div>'+
+      '<div class="segmented">'+
+        '<button type="button" class="segmented__item" role="switch" aria-checked="'+!!t.cont+'" '+
+          'onclick="patchTask(\''+t.id+'\',{cont:'+(!t.cont)+'});render()">継続中</button>'+
+      '</div>'+
+    '</div>'+
+    '<div class="editor__row">'+
+      '<span class="editor__label">日付</span>'+
+      '<input class="input input--date" type="date" value="'+(t.date||'')+'" '+
+        'aria-label="日付" onchange="patchTask(\''+t.id+'\',{date:this.value||null});render()">'+
+      (t.date ? '<button type="button" class="btn btn--ghost btn--sm" '+
+        'onclick="patchTask(\''+t.id+'\',{date:null});render()">日付を外す</button>' : '')+
+      '<div class="editor__spacer"></div>'+
+      '<button type="button" class="btn btn--danger btn--sm" onclick="confirmDelete(\''+t.id+'\')">'+
+        icon('trash')+'<span>削除</span></button>'+
+      '<button type="button" class="btn btn--ghost btn--sm" onclick="editingId=null;render()">閉じる</button>'+
+    '</div>'+
+  '</div>';
+}
+function renameTask(id, val){
+  const t = findTask(id); if(!t) return;
+  const v = val.trim();
+  if(!v){ render(); return; }   // 空にはできない（元の値へ戻す）
+  patchTask(id, { title:v }); render();
+}
+function openEditor(id){ editingId = (editingId===id ? null : id); render(); }
+
+/* タスク追加行（リストの1行目）
+   ・種別の選択は置かない（書く前に判断させないため）
+   ・見出しラベルは置かず、placeholder が文脈を伝える。読み上げ用に label は持つ
+   ・確定ボタンは文字が入っているときだけ出す（空のボタンを置きっぱなしにしない） */
+function composer(dateExpr, placeholder){
+  return '<form class="quick-add" onsubmit="submitAdd('+dateExpr+');return false;">'+
+      '<label class="u-visually-hidden" for="composer-input">タスクを追加</label>'+
+      '<span class="quick-add__mark">'+icon('plus')+'</span>'+
+      '<input class="quick-add__input" id="composer-input" type="text" enterkeyhint="done" '+
+        'autocomplete="off" placeholder="'+esc(placeholder)+'" oninput="syncAddButton()" '+
+        'onkeydown="onComposerKey(event, '+dateExpr+')">'+
+      '<button type="submit" class="btn btn--ghost btn--sm quick-add__submit" '+
+        'id="composer-submit" hidden>追加</button>'+
+    '</form>';
+}
+function syncAddButton(){
+  const box = document.getElementById('composer-input');
+  const btn = document.getElementById('composer-submit');
+  if(box && btn) btn.hidden = !box.value.trim();
+}
+function onComposerKey(e, date){
+  // 日本語入力の変換確定で押した Enter を拾わない。
+  // 変換中の keydown は isComposing=true（環境によっては keyCode 229）で来るので、
+  // それを無視しないと「1回早く」タスクが登録されてしまう。
+  if(e.isComposing || e.keyCode === 229) return;
+  if(e.key === 'Enter'){ e.preventDefault(); submitAdd(date); }
+  else if(e.key === 'Escape'){ e.target.value = ''; syncAddButton(); e.target.blur(); }
+}
+function submitAdd(date){
+  const box = document.getElementById('composer-input');
+  if(!box || !box.value.trim()) return;
+  addTask(box.value, 'work', date);
+  render();
+  const nb = document.getElementById('composer-input');
+  if(nb) nb.focus();   // 続けて書けるようにフォーカスを戻す
+}
+function autoGrow(el){
+  // 高さを測るために一度 auto へ戻すと、その瞬間ページ全体が縮んでスクロール位置が飛ぶ
+  // （下のほうで改行すると画面がグンと上にずれる）。測り終えたら元の位置へ戻す。
+  const y = window.scrollY;
+  el.style.height = 'auto';
+  el.style.height = (el.scrollHeight + 2) + 'px';
+  if(window.scrollY !== y) window.scrollTo(0, y);
+}
+
+/* ---------------------------------------------------------
+   Dialog / Toast（浮遊要素・影を使ってよい唯一の場所）
+--------------------------------------------------------- */
+let dialogPrevFocus = null;
+function openDialog(title, body, actions){
+  const bd = document.getElementById('dialog-backdrop');
+  dialogPrevFocus = document.activeElement;
+  document.getElementById('dialog-title').textContent = title;
+  document.getElementById('dialog-body').textContent = body;
+  const box = document.getElementById('dialog-actions');
+  box.innerHTML = '';
+  actions.forEach((a,i)=>{
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'btn btn--'+a.variant;
+    b.textContent = a.label;
+    b.onclick = ()=>{ closeDialog(); if(a.onClick) a.onClick(); };
+    box.appendChild(b);
+    if(i === actions.length-1) setTimeout(()=>b.focus(), 0);
+  });
+  bd.hidden = false;
+}
+function closeDialog(){
+  document.getElementById('dialog-backdrop').hidden = true;
+  if(dialogPrevFocus && dialogPrevFocus.focus) dialogPrevFocus.focus();
+}
+function confirmDelete(id){
+  const t = findTask(id); if(!t) return;
+  openDialog('タスクを削除', '「'+t.title+'」を削除します。元に戻せません。', [
+    { label:'キャンセル', variant:'ghost' },
+    { label:'削除する',   variant:'danger', onClick:()=>deleteTask(id) }
+  ]);
+}
+function toast(message){
+  const region = document.getElementById('toast-region');
+  const el = document.createElement('div');
+  el.className = 'toast';
+  el.innerHTML = '<span>'+esc(message)+'</span>'+
+    '<button type="button" class="icon-btn icon-btn--sm toast__close" aria-label="閉じる">'+icon('x',14)+'</button>';
+  el.querySelector('button').onclick = ()=>el.remove();
+  region.appendChild(el);
+  setTimeout(()=>el.remove(), 6000);
+}
+document.addEventListener('keydown', e=>{
+  if(e.key === 'Escape'){
+    const bd = document.getElementById('dialog-backdrop');
+    if(!bd.hidden){ closeDialog(); return; }
+    if(editingId){ editingId = null; render(); }
+  }
+});
+
+/* =========================================================
+   画面
+========================================================= */
+function go(v){
+  view = v; editingId = null; connectError = null;
+  render(); window.scrollTo(0,0);
+  if(v === 'box'){                      // 開いた瞬間に書けるようにする（種箱 v1.0 の導線）
+    const el = document.getElementById('seed-input');
+    if(el && window.innerWidth >= 900) el.focus();   // モバイルは勝手にキーボードを出さない
+  }
+}
+
+function render(){
+  renderNav();
+  renderToolbar();
+  const content = document.getElementById('content');
+  if(view==='today')     content.innerHTML = viewToday();
+  else if(view==='box')  content.innerHTML = viewBox();
+  else if(view==='cal')  content.innerHTML = viewCalendar();
+  else if(view==='list') content.innerHTML = viewList();
+  else                   content.innerHTML = viewSettings();
+  content.querySelectorAll('textarea').forEach(autoGrow);
+  syncAddButton();
+  renderSync();
+}
+
+function renderNav(){
+  const forgot = forgotTasks().length;
+  const items = VIEWS.map(v=>{
+    const badge = (v.id==='list' && forgot) ? '<span class="nav__badge">'+forgot+'</span>' : '';
+    return '<button type="button" class="nav__item" onclick="go(\''+v.id+'\')" '+
+      (view===v.id ? 'aria-current="page"' : '')+'>'+icon(v.icon)+
+      '<span>'+v.label+'</span>'+badge+'</button>';
+  }).join('');
+  document.getElementById('nav').innerHTML = items;
+
+  document.getElementById('tabbar').innerHTML = VIEWS.map(v=>
+    '<button type="button" class="tabbar__item" onclick="go(\''+v.id+'\')" '+
+    (view===v.id ? 'aria-current="page"' : '')+'>'+icon(v.icon,20)+
+    '<span>'+v.label+'</span></button>').join('');
+}
+
+function renderToolbar(){
+  const v = VIEWS.find(x=>x.id===view);
+  document.getElementById('toolbar-title').textContent = v.title;
+  const sub = document.getElementById('toolbar-sub');
+  const actions = document.getElementById('toolbar-actions');
+
+  if(view==='today')      sub.textContent = fmtFull(todayStr());
+  else if(view==='box')   sub.textContent = db.seeds.length + ' 件';
+  else if(view==='cal')   sub.textContent = '';
+  else if(view==='list')  sub.textContent = db.tasks.filter(isOpen).length + ' 件未完了';
+  else                    sub.textContent = '';
+
+  actions.innerHTML = '<button type="button" class="btn btn--ghost btn--sm sync" id="sync-btn"></button>';
+  document.getElementById('sync-btn').onclick = onSyncClick;
+  renderSync();
+}
+
+function renderSync(){
+  const btn = document.getElementById('sync-btn');
+  if(!btn) return;
+  const connected = !!localStorage.getItem(LS_TOKEN);
+  let cls = 'btn btn--ghost btn--sm sync', label;
+  if(!connected){ label = 'この端末のみ'; }
+  else if(syncing){ cls += ' sync--busy';  label = '同期中'; }
+  else if(syncErr){ cls += ' sync--error'; label = '同期エラー'; }
+  else if(dirty)  { cls += ' sync--dirty'; label = '保存待ち'; }
+  else            { cls += ' sync--ok';    label = '同期済'; }
+  btn.className = cls;
+  btn.innerHTML = '<span class="sync__dot"></span><span class="btn__label">'+label+'</span>';
+  btn.setAttribute('aria-label', connected ? '同期状態: '+label+'（押すと今すぐ同期）' : '同期は未設定。押すと設定を開く');
+}
+function onSyncClick(){
+  if(!localStorage.getItem(LS_TOKEN)){ go('set'); return; }
+  doSync();
+}
+
+/* --- 今日 ------------------------------------------------
+   置くのは3つだけ: 追加する / 並んでいる / 書く。
+   セクション見出しは付けない（何の欄かは形と位置で分かる）。
+--------------------------------------------------------- */
+function viewToday(){
+  const td = todayStr(), n = note(td);
+  return '<div class="section">'+
+      composer("'"+td+"'", 'やること') +
+      taskList(todayList(), {hideDate:true}, '今日はまだ何もありません') +'</div>'+
+
+    '<div class="section">'+
+      '<textarea class="textarea textarea--note" placeholder="今日のこと" '+
+        'aria-label="今日のメモ・日記" oninput="autoGrow(this)" '+
+        'onchange="setNote(\''+td+'\',this.value)">'+esc(n.memo)+'</textarea>'+
+    '</div>';
+}
+
+/* --- 箱 --------------------------------------------------
+   思いつきを1行で捕まえる場所。入れるときは判断させない。
+   探すのは後からなので、絞り込みは入力欄より下に置く。
+--------------------------------------------------------- */
+function seedRow(x){
+  const d = new Date(x.createdAt);
+  const label = (d.getMonth()+1)+'/'+d.getDate();
+  return '<li class="list__item">'+
+    '<div class="row">'+
+      '<button type="button" class="seed-star" aria-pressed="'+!!x.star+'" '+
+        'aria-label="'+(x.star?'★を外す':'★を付ける')+'" '+
+        'onclick="toggleSeedStar(\''+x.id+'\')">'+icon('star')+'</button>'+
+      '<div class="seed-text">'+esc(x.text)+'</div>'+
+      '<div class="row__meta">'+
+        '<span class="row__date">'+label+'</span>'+
+        '<div class="seed-actions">'+
+          '<button type="button" class="icon-btn icon-btn--sm" aria-label="コピー" '+
+            'onclick="copySeed(\''+x.id+'\', this)">'+icon('copy',14)+'</button>'+
+          '<button type="button" class="icon-btn icon-btn--sm" aria-label="削除" '+
+            'onclick="confirmDeleteSeed(\''+x.id+'\')">'+icon('trash',14)+'</button>'+
+        '</div>'+
+      '</div>'+
+    '</div>'+
+  '</li>';
+}
+async function copySeed(id, btn){
+  const x = db.seeds.find(s=>s.id===id); if(!x) return;
+  let ok = false;
+  try{
+    await navigator.clipboard.writeText(x.text);
+    ok = true;
+  }catch(e){
+    // 標準APIが使えない環境（古いブラウザ等）だけ、旧APIで試す
+    const t = document.createElement('textarea');
+    t.value = x.text;
+    t.style.position = 'fixed'; t.style.opacity = '0';   // 画面がガタつかないように
+    document.body.appendChild(t); t.select();
+    try{ ok = document.execCommand('copy'); }catch(_){ ok = false; }
+    t.remove();
+  }
+  if(!ok){ toast('コピーできませんでした'); return; }   // 失敗を成功と偽らない
+  btn.classList.add('is-done');
+  btn.setAttribute('aria-label','コピーしました');
+  setTimeout(()=>{ btn.classList.remove('is-done'); btn.setAttribute('aria-label','コピー'); }, 1200);
+}
+function confirmDeleteSeed(id){
+  const x = db.seeds.find(s=>s.id===id); if(!x) return;
+  openDialog('削除', '「'+x.text.slice(0,40)+(x.text.length>40?'…':'')+'」を削除します。', [
+    { label:'キャンセル', variant:'ghost' },
+    { label:'削除する',   variant:'danger', onClick:()=>deleteSeed(id) }
+  ]);
+}
+function submitSeed(){
+  const box = document.getElementById('seed-input');
+  if(!box || !box.value.trim()) return;
+  addSeed(box.value);
+  render();
+  const nb = document.getElementById('seed-input');
+  if(nb) nb.focus();            // 連投できるようフォーカスを残す
+}
+function onSeedKey(e){
+  if(e.isComposing || e.keyCode === 229) return;   // 変換確定のEnterは拾わない
+  if(e.key === 'Enter'){ e.preventDefault(); submitSeed(); }
+  else if(e.key === 'Escape'){ e.target.value=''; syncSeedButton(); e.target.blur(); }
+}
+function syncSeedButton(){
+  const box = document.getElementById('seed-input');
+  const btn = document.getElementById('seed-submit');
+  if(box && btn) btn.hidden = !box.value.trim();
+}
+function setBoxQuery(v){
+  boxQuery = v;
+  const el = document.getElementById('box-list');
+  if(el) el.innerHTML = seedListHTML();   // 入力中に再描画すると入力欄が飛ぶので一覧だけ差し替える
+}
+function seedListHTML(){
+  const rows = seedList();
+  if(!rows.length){
+    return emptyState(db.seeds.length ? '見つかりません' : 'まだ何もありません');
+  }
+  return '<ul class="list">'+rows.map(seedRow).join('')+'</ul>';
+}
+
+function viewBox(){
+  const starCount = db.seeds.filter(s=>s.star).length;
+  return '<div class="section">'+
+      '<form class="quick-add" onsubmit="submitSeed();return false;">'+
+        '<label class="u-visually-hidden" for="seed-input">思いついたことを書く</label>'+
+        '<span class="quick-add__mark">'+icon('plus')+'</span>'+
+        '<input class="quick-add__input" id="seed-input" type="text" enterkeyhint="done" '+
+          'autocomplete="off" placeholder="思いついたこと" oninput="syncSeedButton()" '+
+          'onkeydown="onSeedKey(event)">'+
+        '<button type="submit" class="btn btn--ghost btn--sm quick-add__submit" '+
+          'id="seed-submit" hidden>入れる</button>'+
+      '</form>'+
+    '</div>'+
+
+    '<div class="filter">'+
+      '<div class="filter__box">'+icon('search')+
+        '<input class="filter__input" type="search" placeholder="探す" '+
+          'aria-label="箱の中を探す" value="'+esc(boxQuery)+'" '+
+          'oninput="setBoxQuery(this.value)">'+
+      '</div>'+
+      '<button type="button" class="btn btn--secondary btn--sm" aria-pressed="'+boxStarOnly+'" '+
+        'onclick="boxStarOnly=!boxStarOnly;render()">★ '+starCount+'</button>'+
+    '</div>'+
+
+    '<div class="section" id="box-list">'+ seedListHTML() +'</div>';
+}
+
+/* --- カレンダー ------------------------------------------ */
+function moveMonth(delta){
+  const [y,m] = calCursor.split('-').map(Number);
+  const d = new Date(y, m-1+delta, 1);
+  calCursor = d.getFullYear()+'-'+pad(d.getMonth()+1);
+  render();
+}
+function selDay(d){ calSel = d; editingId = null; render(); }
+function jumpToday(){ calCursor = monthKey(todayStr()); calSel = todayStr(); render(); }
+
+function viewCalendar(){
+  const [y,m] = calCursor.split('-').map(Number);
+  const first = new Date(y, m-1, 1);
+  const cur = new Date(first); cur.setDate(1 - first.getDay());
+
+  let cells = '';
+  for(let i=0; i<42; i++){
+    const ds = dstr(cur);
+    const out = cur.getMonth() !== m-1;
+    if(i >= 35 && out) break;
+    const cls = ['calendar__day'];
+    if(out) cls.push('calendar__day--out');
+    if(ds === todayStr()) cls.push('calendar__day--today');
+    cells += '<button type="button" class="'+cls.join(' ')+'" aria-pressed="'+(ds===calSel)+'" '+
+      'aria-label="'+fmtFull(ds)+'" onclick="selDay(\''+ds+'\')">'+cur.getDate()+
+      (hasContent(ds) ? '<span class="calendar__dot"></span>' : '')+'</button>';
+    cur.setDate(cur.getDate()+1);
+  }
+
+  const d = calSel, n = note(d);
+  const nav =
+    '<span class="tip"><button type="button" class="icon-btn" onclick="moveMonth(-1)" aria-label="前の月">'+
+      icon('chevron-left')+'<span class="tip__bubble">前の月</span></button></span>'+
+    '<span class="tip"><button type="button" class="icon-btn" onclick="moveMonth(1)" aria-label="次の月">'+
+      icon('chevron-right')+'<span class="tip__bubble">次の月</span></button></span>'+
+    '<button type="button" class="btn btn--ghost btn--sm" onclick="jumpToday()">今日へ</button>';
+
+  return '<div class="section calendar">'+
+      section(y+'年'+m+'月', {aside:nav, strong:true})+
+      '<div class="calendar__grid">'+
+        WDAYS.map(w=>'<div class="calendar__wd">'+w+'</div>').join('')+ cells +
+      '</div>'+
+    '</div>'+
+
+    '<div class="section">'+ section(fmtFull(d), {strong:true}) +
+      composer("'"+d+"'", 'この日にやること') +
+      taskList(dayList(d), {hideDate:true}, 'この日の記録はありません') +'</div>'+
+
+    '<div class="section">'+
+      '<textarea class="textarea textarea--note" placeholder="この日のこと" '+
+        'aria-label="この日のメモ・日記" oninput="autoGrow(this)" '+
+        'onchange="setNote(\''+d+'\',this.value)">'+esc(n.memo)+'</textarea>'+
+    '</div>';
+}
+
+/* --- 一覧 ------------------------------------------------ */
+function viewList(){
+  const forgot = forgotTasks(), cont = contTasks();
+  const forgotIds = new Set(forgot.map(t=>t.id));
+  // 上のセクションに出したものは重複させない（忘れているもの / 継続中 を除いた残り）
+  const open = db.tasks.filter(t=>isOpen(t) && !t.cont && !forgotIds.has(t.id))
+                       .sort((a,b)=> (a.date||'9999-99') < (b.date||'9999-99') ? -1 : 1);
+  const done = db.tasks.filter(t=>t.status==='done')
+                       .sort((a,b)=> b.doneAt - a.doneAt).slice(0,100);
+  return '<div class="section">'+ composer('null', 'いつかやること') +'</div>'+
+
+    '<div class="section">'+ section('忘れているもの', {count:forgot.length}) +
+      taskList(forgot, {showIdle:true}, '取りこぼしはありません') +'</div>'+
+
+    '<div class="section">'+ section('継続中', {count:cont.length}) +
+      taskList(cont, {hideCont:true}, 'ありません') +'</div>'+
+
+    '<div class="section">'+ section('未完了', {count:open.length}) +
+      taskList(open, {showIdle:true}, 'ありません') +'</div>'+
+
+    '<div class="section">'+
+      '<button type="button" class="disclosure__trigger" aria-expanded="'+showDone+'" '+
+        'onclick="showDone=!showDone;render()">'+icon('chevron-right')+
+        '<span>完了済み</span><span class="section__count u-mono">'+done.length+'</span></button>'+
+      (showDone ? taskList(done, {}, 'ありません') : '')+
+    '</div>';
+}
+
+/* --- 設定 ------------------------------------------------ */
+function viewSettings(){
+  const token = localStorage.getItem(LS_TOKEN);
+  const gist  = localStorage.getItem(LS_GIST);
+  let sync;
+
+  if(token && gist){
+    sync = '<div class="status-card"><dl>'+
+        '<dt>状態</dt><dd>'+(syncErr ? '接続済み（エラーあり）' : '接続済み')+'</dd>'+
+        '<dt>Gist</dt><dd>'+esc(gist)+'</dd>'+
+        '<dt>最終同期</dt><dd>'+(lastSyncAt ? new Date(lastSyncAt).toLocaleString('ja-JP') : '—')+'</dd>'+
+        (syncErr ? '<dt>エラー</dt><dd>'+esc(syncErr)+'</dd>' : '')+
+      '</dl></div>'+
+      '<div class="actions">'+
+        '<button type="button" class="btn btn--secondary" onclick="doSync()">'+
+          icon('refresh')+'<span class="btn__label">今すぐ同期</span></button>'+
+        '<button type="button" class="btn btn--ghost" onclick="confirmDisconnect()">接続を解除</button>'+
+      '</div>';
+  } else {
+    sync = '<p class="prose">GitHub の Personal Access Token を登録すると、非公開 Gist を作成して端末間で同期します。'+
+        'トークンは各端末のブラウザ内にのみ保存されます。</p>'+
+      '<ol class="prose">'+
+        '<li><a href="https://github.com/settings/tokens/new?scopes=gist&description=hibi" target="_blank" rel="noopener">'+
+          'github.com/settings/tokens/new</a> を開く</li>'+
+        '<li>scope は <strong>gist</strong> だけにチェックして作成</li>'+
+        '<li>表示されたトークンを下に貼り付ける</li>'+
+      '</ol>'+
+      '<div class="form">'+
+        '<div class="field'+(connectError ? ' field--error' : '')+'">'+
+          '<label class="field__label" for="token-input">アクセストークン</label>'+
+          '<input class="input" id="token-input" type="password" autocomplete="off" '+
+            'placeholder="ghp_ または github_pat_" '+
+            (connectError ? 'aria-invalid="true" aria-describedby="token-error"' : '')+'>'+
+          (connectError
+            ? '<p class="field__error" id="token-error">'+esc(connectError)+'</p>'
+            : '<p class="field__hint">他の端末でも同じトークンを入れると、同じ Gist を自動で見つけます。</p>')+
+        '</div>'+
+        '<div class="actions">'+
+          '<button type="button" class="btn btn--primary" id="connect-btn" onclick="connect()">'+
+            '<span class="btn__label">接続する</span></button>'+
+        '</div>'+
+      '</div>';
+  }
+
+  return '<div class="section">'+ section('同期') + sync +'</div>'+
+
+    '<div class="section">'+ section('データ') +
+      '<div class="status-card"><dl>'+
+        '<dt>タスク</dt><dd>'+db.tasks.length+'</dd>'+
+        '<dt>箱</dt><dd>'+db.seeds.length+'</dd>'+
+        '<dt>記録のある日</dt><dd>'+Object.keys(db.notes).filter(d=>db.notes[d].memo||db.notes[d].diary).length+'</dd>'+
+      '</dl></div>'+
+      '<div class="actions">'+
+        '<button type="button" class="btn btn--secondary" onclick="exportData()">'+
+          icon('download')+'<span class="btn__label">バックアップを書き出す</span></button>'+
+        '<button type="button" class="btn btn--secondary" '+
+          'onclick="document.getElementById(\'import-file\').click()">'+
+          icon('inbox')+'<span class="btn__label">取り込む</span></button>'+
+        '<input type="file" id="import-file" accept="application/json,.json" '+
+          'class="u-visually-hidden" onchange="importFile(this)">'+
+      '</div>'+
+      '<p class="field__hint">schema（wall）の投稿JSONと、このアプリのバックアップを取り込めます。'+
+        '既にあるものは飛ばすので、重ねて実行しても増えません。</p>'+
+    '</div>'+
+
+    '<div class="section">'+ section('使い方') +
+      '<ul class="prose">'+
+        '<li>タスク名を押すと、種別・継続中・日付・削除を編集できます。</li>'+
+        '<li>「継続中」にすると毎日「今日」に表示され続けます。</li>'+
+        '<li>期限を過ぎたタスクと、日付なしで'+FORGOT_DAYS+'日以上動きのないタスクは「忘れているもの」に集まります。</li>'+
+        '<li>メモと日記は日付ごとに保存され、カレンダーから見返せます。</li>'+
+      '</ul>'+
+    '</div>';
+}
+
+/* =========================================================
+   GitHub Gist 同期
+   ローカルが常に正。push前に必ず pull → merge する。
+========================================================= */
+async function gh(path, opts){
+  const res = await fetch('https://api.github.com'+path, Object.assign({
+    headers:{ 'Authorization':'Bearer '+localStorage.getItem(LS_TOKEN),
+              'Accept':'application/vnd.github+json' }
+  }, opts));
+  if(!res.ok){
+    const body = await res.text().catch(()=> '');
+    throw new Error('GitHub API '+res.status+(body ? ': '+body.slice(0,120) : ''));
+  }
+  return res.json();
+}
+
+async function connect(){
+  const box = document.getElementById('token-input');
+  const btn = document.getElementById('connect-btn');
+  const tok = box.value.trim();
+  connectError = null;
+  if(!tok){ connectError = 'トークンを入力してください。'; render(); return; }
+
+  btn.classList.add('is-loading');
+  btn.querySelector('.btn__label').textContent = '接続中';
+  localStorage.setItem(LS_TOKEN, tok);
+  try{
+    const gists = await gh('/gists?per_page=100');
+    let mine = gists.find(g => g.files && g.files[FILENAME]);
+    if(!mine){
+      mine = await gh('/gists', { method:'POST', body: JSON.stringify({
+        description:'hibi. task & diary data', public:false,
+        files:{ [FILENAME]:{ content: JSON.stringify(db) } }
+      })});
+    }
+    localStorage.setItem(LS_GIST, mine.id);
+    await doSync();
+    render();
+    toast('同期を開始しました。');
+  }catch(e){
+    localStorage.removeItem(LS_TOKEN);
+    localStorage.removeItem(LS_GIST);
+    connectError = e.message;
+    render();
+  }
+}
+function confirmDisconnect(){
+  openDialog('同期を解除', 'この端末の同期を止めます。Gist と端末内のデータは残ります。', [
+    { label:'キャンセル', variant:'ghost' },
+    { label:'解除する', variant:'secondary', onClick:()=>{
+        localStorage.removeItem(LS_TOKEN); localStorage.removeItem(LS_GIST);
+        syncErr = null; render();
+    }}
+  ]);
+}
+
+/* 要素ごとに updatedAt の新しい方を採用。削除は墓標で伝播。 */
+function mergeData(a, b){
+  const map = {};
+  [...a.tasks, ...b.tasks].forEach(t=>{
+    if(!map[t.id] || t.updatedAt > map[t.id].updatedAt) map[t.id] = t;
+  });
+  const del = {};
+  [a.deleted||{}, b.deleted||{}].forEach(src=>{
+    Object.keys(src).forEach(id=>{ del[id] = Math.max(del[id]||0, src[id]); });
+  });
+  Object.keys(del).forEach(id=>{
+    if(map[id] && del[id] >= map[id].updatedAt) delete map[id];
+  });
+  const cutoff = now() - 90*24*3600*1000;          // 90日で墓標を掃除
+  Object.keys(del).forEach(id=>{ if(del[id] < cutoff) delete del[id]; });
+
+  const notes = Object.assign({}, a.notes);
+  Object.keys(b.notes||{}).forEach(d=>{
+    if(!notes[d] || (b.notes[d].updatedAt||0) > (notes[d].updatedAt||0)) notes[d] = b.notes[d];
+  });
+
+  // 箱（seeds）もタスクと同じ規則：id ごとに新しい更新が勝ち、削除は墓標で伝わる
+  const smap = {};
+  [...(a.seeds||[]), ...(b.seeds||[])].forEach(x=>{
+    if(!smap[x.id] || x.updatedAt > smap[x.id].updatedAt) smap[x.id] = x;
+  });
+  Object.keys(del).forEach(id=>{
+    if(smap[id] && del[id] >= smap[id].updatedAt) delete smap[id];
+  });
+  const seeds = Object.values(smap).sort((x,y)=> y.createdAt - x.createdAt);
+
+  return { version:1, tasks:Object.values(map), notes, seeds, deleted:del };
+}
+
+async function doSync(){
+  const gist = localStorage.getItem(LS_GIST);
+  if(!localStorage.getItem(LS_TOKEN) || !gist || syncing) return;
+  syncing = true; syncErr = null; renderSync();
+  try{
+    const g = await gh('/gists/'+gist);
+    const f = g.files[FILENAME];
+    let remote = { version:1, tasks:[], notes:{}, deleted:{} };
+    if(f){
+      let content = f.content;
+      if(f.truncated) content = await (await fetch(f.raw_url)).text();
+      try{ remote = JSON.parse(content); }catch(e){}
+    }
+    const before = JSON.stringify(db);
+    db = mergeData(db, remote);
+    localStorage.setItem(LS_DATA, JSON.stringify(db));
+    const merged = JSON.stringify(db);
+    if(merged !== JSON.stringify(remote)){
+      await gh('/gists/'+gist, { method:'PATCH',
+        body: JSON.stringify({ files:{ [FILENAME]:{ content: merged } } }) });
+    }
+    dirty = false; lastSyncAt = now(); syncing = false;
+    if(merged !== before) render(); else renderSync();
+  }catch(e){
+    syncErr = e.message; syncing = false; renderSync();
+    toast('同期できませんでした: '+e.message);
+  }
+}
+function schedulePush(){
+  if(!localStorage.getItem(LS_TOKEN)) return;
+  clearTimeout(syncTimer);
+  syncTimer = setTimeout(doSync, 4000);   // 入力が落ち着いてからまとめて送る
+}
+
+/* 取り込み。schema(wall) の投稿JSONと、hibi のバックアップJSONの両方を受ける。
+   既にあるidは触らず、無いものだけ足す（重ねて実行しても増えない）。 */
+function importFile(input){
+  const f = input.files && input.files[0];
+  if(!f) return;
+  const reader = new FileReader();
+  reader.onload = () => {
+    let added = 0, skipped = 0;
+    try{
+      const raw = JSON.parse(reader.result);
+      const rows = Array.isArray(raw) ? raw
+                 : Array.isArray(raw.seeds) ? raw.seeds
+                 : Array.isArray(raw.notes) ? raw.notes : null;
+      if(!rows) throw new Error('読める形式ではありません');
+
+      const have = new Set(db.seeds.map(x=>x.id));
+      rows.forEach(r=>{
+        const text = (r.text || r.content || '').trim();   // hibi は text / schema は content
+        if(!text) return;
+        const id = String(r.id || uid());
+        if(have.has(id) || db.deleted[id]){ skipped++; return; }
+        const created = Number(r.createdAt || r.created || now());
+        db.seeds.push({ id, text, star:!!r.star, createdAt:created, updatedAt:Number(r.updatedAt || created) });
+        have.add(id); added++;
+      });
+
+      // hibi のバックアップならタスクと日記も戻す
+      if(raw && !Array.isArray(raw) && raw.tasks && raw.notes && !Array.isArray(raw.notes)){
+        db = mergeData(db, Object.assign({version:1,tasks:[],notes:{},seeds:[],deleted:{}}, raw));
+      }
+      db.seeds.sort((a,b)=> b.createdAt - a.createdAt);
+      persist(); render();
+      toast(added + ' 件を取り込みました' + (skipped ? '（' + skipped + ' 件は既にあるので飛ばしました）' : ''));
+    }catch(e){
+      toast('取り込めませんでした: ' + e.message);
+    }
+    input.value = '';
+  };
+  reader.readAsText(f);
+}
+
+function exportData(){
+  const blob = new Blob([JSON.stringify(db, null, 2)], {type:'application/json'});
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = 'hibi-backup-'+todayStr()+'.json';
+  a.click();
+  URL.revokeObjectURL(a.href);
+  toast('バックアップを書き出しました。');
+}
+
+/* --- 起動 ------------------------------------------------ */
+document.getElementById('dialog-backdrop').addEventListener('click', e=>{
+  if(e.target.id === 'dialog-backdrop') closeDialog();
+});
+window.addEventListener('visibilitychange', ()=>{ if(!document.hidden) doSync(); });
+migrateNotes();
+render();
+doSync();
+</script>
+</body>
+</html>
